@@ -1,0 +1,111 @@
+TASK: Find posts published by Donald J. Trump account on Facebook between 01/01/2013-10/01/2013 
+
+The URL will be made up of:
+
+1. 1st part URL:
+
+facebook.com/search/type/?q=query&epa=FILTERS&filters=
+
+# Amend the URL
+	Replace 'type' with Facebook Type e.g., top, posts, people, photos, videos, pages or places
+	Replace 'query' with keyword (can't be blank)
+----------------------------------------------
+
+and a converted to Base 64 version of the below
+
+2. 2nd part URL (needs converting from JSON to Base 64)
+
+JSON:
+
+{"rp_author":"{\"name\":\"author\",\"args\":\"FACEBOOKID\"}","rp_creation_time":"{\"name\":\"creation_time\",\"args\":\"{\\\"start_year\\\":\\\"YYYY\\\",\\\"start_month\\\":\\\"YYYY-M\\\",\\\"end_year\\\":\\\"YYYY\\\",\\\"end_month\\\":\\\"YYYY-M\\\",\\\"start_day\\\":\\\"YYYY-M-D\\\",\\\"end_day\\\":\\\"YYYY-M-D\\\"}\"}"}
+
+
+# Amend the JSON to reflect the query
+	Add dates to match the query (months and days do not need a 
+	You will need to find Donald J Trump's Facebook ID (the account is https://www.facebook.com/DonaldTrump) and put this in the text where it says FACEBOOKID
+ 
+
+You can test that the JSON is correct @ https://jsonformatter.curiousconcept.com/
+	
+Convert JSON to Base64 @ https://gchq.github.io/CyberChef/
+
+
+HELP IF STRUGGLING BELOW:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HELP IF STRUGGLING:
+-------------------
+
+
+https://www.facebook.com/DonaldTrump 
+FACEBOOKID: 100044274887410
+
+AMENDED QUERY URL
+facebook.com/search/posts/?q=trump&epa=FILTERS&filters=
+
+AMENDED JSON
+{"rp_author":"{\"name\":\"author\",\"args\":\"100044274887410\"}","rp_creation_time":"{\"name\":\"creation_time\",\"args\":\"{\\\"start_year\\\":\\\"2013\\\",\\\"start_month\\\":\\\"2013-1\\\",\\\"end_year\\\":\\\"2013\\\",\\\"end_month\\\":\\\"2013-1\\\",\\\"start_day\\\":\\\"2013-1-1\\\",\\\"end_day\\\":\\\"2013-1-10\\\"}\"}"}
+
+AMENDED JSON CONVERTED TO BASE 64
+eyJycF9hdXRob3IiOiJ7XCJuYW1lXCI6XCJhdXRob3JcIixcImFyZ3NcIjpcIjEwMDA0NDI3NDg4NzQxMFwifSIsInJwX2NyZWF0aW9uX3RpbWUiOiJ7XCJuYW1lXCI6XCJjcmVhdGlvbl90aW1lXCIsXCJhcmdzXCI6XCJ7XFxcInN0YXJ0X3llYXJcXFwiOlxcXCIyMDEzXFxcIixcXFwic3RhcnRfbW9udGhcXFwiOlxcXCIyMDEzLTFcXFwiLFxcXCJlbmRfeWVhclxcXCI6XFxcIjIwMTNcXFwiLFxcXCJlbmRfbW9udGhcXFwiOlxcXCIyMDEzLTFcXFwiLFxcXCJzdGFydF9kYXlcXFwiOlxcXCIyMDEzLTEtMVxcXCIsXFxcImVuZF9kYXlcXFwiOlxcXCIyMDEzLTEtMTBcXFwifVwifSJ9
+
+---------------------------------------------------------------------------------------------
+
+
+FULL SEARCH URL for posts published by Donald J. Trump account on Facebook between 01/01/2013-10/01/2013:
+
+facebook.com/search/posts/?q=trump&epa=FILTERS&filters=eyJycF9hdXRob3IiOiJ7XCJuYW1lXCI6XCJhdXRob3JcIixcImFyZ3NcIjpcIjEwMDA0NDI3NDg4NzQxMFwifSIsInJwX2NyZWF0aW9uX3RpbWUiOiJ7XCJuYW1lXCI6XCJjcmVhdGlvbl90aW1lXCIsXCJhcmdzXCI6XCJ7XFxcInN0YXJ0X3llYXJcXFwiOlxcXCIyMDEzXFxcIixcXFwic3RhcnRfbW9udGhcXFwiOlxcXCIyMDEzLTFcXFwiLFxcXCJlbmRfeWVhclxcXCI6XFxcIjIwMTNcXFwiLFxcXCJlbmRfbW9udGhcXFwiOlxcXCIyMDEzLTFcXFwiLFxcXCJzdGFydF9kYXlcXFwiOlxcXCIyMDEzLTEtMVxcXCIsXFxcImVuZF9kYXlcXFwiOlxcXCIyMDEzLTEtMTBcXFwifVwifSJ9
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
